@@ -1,0 +1,66 @@
+/* Custom dark mode styles */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.content-body {
+    padding: 0 5px;
+    padding-top: 80px;
+}
+@media (min-width: 576px){
+.content-body {
+    margin: 0 auto;
+    max-width: 1140px;
+    padding-top: 80px;
+    }
+}
+
+.desk {
+    max-width: 600px;
+}
+
+@media (max-width: 420px) {
+    .space-y-8 {
+    max-width: 90%;
+    margin-left: 5px;
+    }
+    .site {
+    max-width: 90%;
+    margin-left: 5px;
+    }
+}
+
+h2 {
+    margin-bottom: 4px;
+}
+
+.link:hover {
+    text-decoration: underline;
+    display: inline-block; /* Supaya border hanya di bawah teks, bukan sepanjang container */
+    border-bottom: 2px solid white; /* Sesuaikan ketebalan dan warna garis */
+    line-height: 1; /* Pastikan tinggi garis sesuai dengan teks */
+    margin-bottom: 0; /* Hilangkan margin bawah */
+}
+
+
+/* Contoh CSS untuk Navbar */
+.navbar {
+    position: relative;
+    z-index: 1000; /* Pastikan navbar tetap di atas */
+}
+
+/* CSS untuk produk */
+.product-container {
+    margin-top: 20px; /* Atur margin untuk menghindari tumpang tindih dengan navbar */
+}
+
+

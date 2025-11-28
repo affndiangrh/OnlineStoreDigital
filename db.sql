@@ -1,0 +1,5 @@
+CREATE TABLE gallery (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    image_url VARCHAR(255) NOT NULL,
+    alt_text VARCHAR(255) NOT NULL
+);
